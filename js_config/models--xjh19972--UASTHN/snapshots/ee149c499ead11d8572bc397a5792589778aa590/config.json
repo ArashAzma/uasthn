@@ -1,0 +1,10 @@
+{
+  "model_config": {
+    "corr_level": 4,
+    "database_size": 1536,
+    "fine_padding": 0,
+    "iters_lev0": 6,
+    "iters_lev1": 6,
+    "resize_width": 256
+  }
+}

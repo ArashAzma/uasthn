@@ -1,0 +1,12 @@
+# generated / machine-specific
+logs/
+nul
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+
+# benchmark scratch outputs (keep the bench scripts themselves)
+scratch_bench/
+scratch_bench_logs/
