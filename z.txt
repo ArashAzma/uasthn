@@ -1,0 +1,4 @@
+docker run --rm -it --cpuset-cpus=0-3 --memory=3500m --memory-swap=3500m -v "${PWD}:/app" -w /app tts-sim bash
+
+pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu
+pip install --no-cache-dir numpy scipy scikit-image opencv-python-headless h5py scikit-learn Pillow tqdm matplotlib wandb kornia googledrivedownloader
